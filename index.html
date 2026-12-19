@@ -111,10 +111,10 @@ title: ""
         <span class="exp-dot" aria-hidden="true"></span>
         <div class="exp-card">
           <div class="exp-header">
-            <span class="exp-role">{{ role.title }}</span>
+            <span class="exp-role">{% if role.current %}{{ role.title | default: site.author.role }}{% else %}{{ role.title }}{% endif %}</span>
             <span class="exp-period">{{ role.period }}</span>
           </div>
-          <div class="exp-org">{{ role.org }} · {{ role.location }}</div>
+          <div class="exp-org">{% if role.current %}{{ role.org | default: site.author.affiliation }} · {{ role.location | default: site.author.location }}{% else %}{{ role.org }} · {{ role.location }}{% endif %}</div>
           <p class="exp-summary">{{ role.summary }}</p>
           {% include tags.html tags=role.tags %}
         </div>

@@ -1,8 +1,7 @@
 roles:
-  - title: "Senior Applied Scientist (NLP / LLM)"
-    org: "Inception42 (A G42 Company)"
-    location: "Abu Dhabi, UAE"
-    period: "Aug 2023 – Present"
+  # Current role automatically inherits `role`, `affiliation`, and `location` from `_config.yml`
+  # (you can add `title:`, `org:`, or `location:` here only if you want to override `_config.yml`)
+  - period: "Aug 2023 – Present"
     current: true
     summary: "Training open-weight multilingual & domain LLMs (Jais-2, Nanda, Sherkala, EnergyLLM), improving instruction following by 2.5× via model merging, and architecting production Agentic-AI & embedding-free RAG workflows for Abu Dhabi Government and FAB."
     tags:
