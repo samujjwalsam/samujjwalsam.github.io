@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© {{ 'now' | date: "%Y" }} {{ site.author.name }} · Built with Markdown &amp; GitHub Pages</p>
+    <div class="footer-links">
+      {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+      {% if site.social.github %}<a href="{{ site.social.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+      {% if site.social.scholar %}<a href="{{ site.social.scholar }}" target="_blank" rel="noopener">Scholar</a>{% endif %}
+      {% if site.social.linkedin %}<a href="{{ site.social.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+      {% if site.social.orcid %}<a href="{{ site.social.orcid }}" target="_blank" rel="noopener">ORCID</a>{% endif %}
+    </div>
+  </div>
+</footer>

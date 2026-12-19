@@ -1,0 +1,17 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      {% for item in site.nav %}
+        {% assign is_active = false %}
+        {% if item.url == '/' and page.url == '/' %}
+          {% assign is_active = true %}
+        {% elsif item.url != '/' and page.url contains item.url %}
+          {% assign is_active = true %}
+        {% endif %}
+        <a href="{{ item.url | relative_url }}" class="nav-link{% if is_active %} active{% endif %}">{{ item.title }}</a>
+      {% endfor %}
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,43 @@
+title: "Samujjwal Ghosh"
+tagline: "Applied Scientist (Ph.D.) · LLMs, Agentic AI & Graph ML"
+description: "Personal website of Samujjwal Ghosh — Applied Scientist at Inception (G42), Abu Dhabi, working on Large Language Models, Agentic AI, and Reasoning."
+url: "https://samujjwalsam.github.io"
+baseurl: ""
+
+author:
+  name: "Samujjwal Ghosh"
+  role: "Applied Scientist (NLP / LLM)"
+  affiliation: "Inception, G42"
+  location: "Abu Dhabi, UAE"
+  email: "samujjwal.86@gmail.com"
+  initials: "SG"
+  # To use a real headshot, place your photo at assets/img/avatar.jpg and uncomment the line below:
+  # avatar: "/assets/img/avatar.jpg"
+
+social:
+  github: "https://github.com/SamujjwalSam"
+  linkedin: "https://www.linkedin.com/in/samujjwal/"
+  scholar: "https://scholar.google.com/citations?hl=en&user=kROmZdsAAAAJ"
+  orcid: "https://orcid.org/0000-0003-2859-7358"
+
+nav:
+  - title: "About"
+    url: "/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "Notes"
+    url: "/notes/"
+  - title: "CV"
+    url: "/cv/"
+
+# GitHub Pages native Jekyll settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+permalink: /notes/:year/:month/:day/:title/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,46 @@
+roles:
+  - title: "Applied Scientist (NLP / LLM)"
+    org: "Inception AI, G42"
+    location: "Abu Dhabi, UAE"
+    period: "Aug 2023 – Present"
+    summary: "Training and optimizing open-weight multilingual and domain-specific LLMs (Jais-2, Nanda, Sherkala, EnergyLLM) and architecting production Agentic-AI and embedding-free RAG systems."
+
+  - title: "Machine Learning Engineer (Graph ML, GNN)"
+    org: "Intel"
+    location: "India"
+    period: "Feb 2022 – Jun 2023"
+    summary: "Engineered scalable Graph Neural Network pipelines for 110M+ node enterprise graphs, improving training efficiency and ONNX/BF16 inference latency."
+
+  - title: "Research Intern"
+    org: "Goldman Sachs R&D"
+    location: "India"
+    period: "May 2021 – Aug 2021"
+    summary: "Prototyped end-to-end Retrieval-Augmented Generation and Fusion-in-Decoder QA systems using autoregressive LLMs (T5, BART)."
+
+  - title: "Machine Learning Advisor"
+    org: "SpoonShot"
+    location: "Remote"
+    period: "Apr 2020 – Dec 2021"
+    summary: "Advised a food-tech startup on applied Machine Learning and NLP modeling."
+
+  - title: "Software Engineer"
+    org: "Veritas (formerly Symantec)"
+    location: "Pune, India"
+    period: "Jul 2012 – Jan 2016"
+    summary: "Built security features and an automated test suite (650+ tests) for NetBackup."
+
+education:
+  - degree: "Ph.D. in Machine Learning (CSE)"
+    school: "IIT Hyderabad"
+    period: "2016 – 2022"
+    detail: "Advisor: Dr. M. S. Desarkar · Thesis: Towards Limited Supervision in Utilizing Social Media for Disaster Response"
+
+  - degree: "M.Tech. in Computer Science & Engineering"
+    school: "IIT Kharagpur"
+    period: "2010 – 2012"
+    detail: "Advisor: Dr. P. P. Chakrabarti · General Motors sponsored thesis on approximation algorithms for embedded systems"
+
+  - degree: "B.Tech. in Computer Science & Engineering"
+    school: "West Bengal University of Technology"
+    period: "2004 – 2008"
+    detail: ""

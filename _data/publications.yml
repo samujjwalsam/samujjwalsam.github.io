@@ -1,0 +1,92 @@
+# Add new publications at the top of this list.
+# Set `selected: true` to feature a paper on the home page.
+
+- title: "Jais 2: A Family of Arabic-Centric Open Large Language Models"
+  authors: "Anwar et al. (incl. Samujjwal Ghosh)"
+  venue: "EMNLP'26"
+  year: 2026
+  type: "conference"
+  selected: true
+  links:
+    - label: "Models"
+      url: "https://huggingface.co/collections/inceptionai/jais-family-66add8bb9c381f5492ddb6f4"
+
+- title: "Nanda Family: Open-Weights Generative Large Language Models for Hindi"
+  authors: "Singh et al. (incl. Samujjwal Ghosh)"
+  venue: "EACL'26"
+  year: 2026
+  type: "conference"
+  selected: true
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2504.06011"
+
+- title: "Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting"
+  authors: "Koto et al. (incl. Samujjwal Ghosh)"
+  venue: "COLM'25"
+  year: 2025
+  type: "conference"
+  selected: true
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2503.01493"
+
+- title: "Assessing The Capabilities Of Large Language Models For Oil And Gas Industry Applications"
+  authors: "Castanedo et al. (incl. Samujjwal Ghosh)"
+  venue: "ADIPEC'25"
+  year: 2025
+  type: "conference"
+  selected: true
+  links: []
+
+- title: "Bilingual Adaptation of Monolingual Foundation Models"
+  authors: "Gosal et al. (incl. Samujjwal Ghosh)"
+  venue: "ICML'24 Workshop"
+  year: 2024
+  type: "conference"
+  selected: true
+  links:
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=XfA4HYYGLz"
+
+- title: "Unsupervised Domain Adaptation With Global and Local Graph Neural Networks Under Limited Supervision and Its Application to Disaster Response"
+  authors: "Samujjwal Ghosh, Subhadeep Maji, Maunendra Sankar Desarkar"
+  venue: "IEEE T-CSS"
+  year: 2023
+  type: "journal"
+  selected: true
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1109/TCSS.2022.3159109"
+
+- title: "Graph Neural Network Enhanced Language Models for Disaster Related Multilingual Text Classification"
+  authors: "Samujjwal Ghosh"
+  venue: "WebSci'22"
+  year: 2022
+  type: "conference"
+  selected: false
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1145/3501247.3531561"
+
+- title: "Effective Utilization of Labeled Data from Related Past Datasets using Graph Contrastive Pre-training"
+  authors: "Samujjwal Ghosh et al."
+  venue: "ACM SAC'22"
+  year: 2022
+  type: "conference"
+  selected: false
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1145/3477314.3507194"
+    - label: "Talk"
+      url: "https://youtu.be/D2HdpJWp8zs"
+
+- title: "Class Specific TF-IDF Boosting for Short-text Classification: Application to Short-texts Generated During Disasters"
+  authors: "Samujjwal Ghosh, Maunendra Sankar Desarkar"
+  venue: "WWW'18 Workshop"
+  year: 2018
+  type: "conference"
+  selected: false
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1145/3184558.3191621"
