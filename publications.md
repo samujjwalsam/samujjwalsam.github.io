@@ -4,39 +4,57 @@ title: Publications
 permalink: /publications/
 ---
 
-# Publications
+<header class="page-header">
+  <h1>Publications</h1>
+  <p class="page-subtitle">
+    Selected peer-reviewed papers and preprints. Full list on
+    <a href="{{ site.social.scholar }}" target="_blank" rel="noopener">Google Scholar</a> and
+    <a href="{{ site.social.orcid }}" target="_blank" rel="noopener">ORCID</a>.
+  </p>
+</header>
 
-A selection of my peer-reviewed papers and preprints. For the complete and most up-to-date list, see [Google Scholar]({{ site.social.scholar }}) or [ORCID]({{ site.social.orcid }}).
-
-<section class="section">
+{% assign pubs_by_year = site.data.publications | group_by: "year" %}
+{% for group in pubs_by_year %}
+<section class="pub-year-group">
+  <h2 class="pub-year-heading">{{ group.name }}</h2>
   <ul class="pub-list">
-    {% for pub in site.data.publications %}
-      <li class="pub-item">
-        <div class="pub-top">
-          <span class="venue-badge">{{ pub.venue }}</span>
-          <span class="pub-title">{{ pub.title }}</span>
+    {% for pub in group.items %}
+      <li class="pub-entry">
+        <div>
+          <span class="venue-badge">{{ pub.badge }}</span>
         </div>
-        <p class="pub-authors">{{ pub.authors }} ({{ pub.year }})</p>
-        {% if pub.links.size > 0 %}
-          <div class="pub-links">
+        <div>
+          <div class="pub-title">{{ pub.title }}</div>
+          <div class="pub-authors">{{ pub.authors | replace: "Samujjwal Ghosh", "<strong>Samujjwal Ghosh</strong>" }}</div>
+          <div class="pub-venue">{{ pub.venue }}</div>
+          <div class="pub-actions">
             {% for link in pub.links %}
-              <a class="pub-link" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+              <a class="pub-btn" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
             {% endfor %}
+            {% if pub.bibtex %}
+              <button class="pub-btn bibtex-toggle" type="button" data-target="bib-{{ pub.id }}">BibTeX</button>
+            {% endif %}
           </div>
-        {% endif %}
+          {% if pub.bibtex %}
+            <pre id="bib-{{ pub.id }}" class="bibtex-block">{{ pub.bibtex | strip }}</pre>
+          {% endif %}
+        </div>
       </li>
     {% endfor %}
   </ul>
 </section>
+{% endfor %}
 
-<section class="section">
-  <div class="section-header">
-    <h2>Selected Talks</h2>
-  </div>
-  <ul>
-    <li><strong>Introductory Graph Neural Networks (with Hands-On)</strong> — Invited talk at IIIT Kottayam (<a href="https://youtu.be/7UVFRzocVQ8" target="_blank" rel="noopener">Video</a>)</li>
-    <li><strong>Graph Contrastive Pre-training (GCPT)</strong> — ACM SAC'22 (<a href="https://youtu.be/D2HdpJWp8zs" target="_blank" rel="noopener">Video</a>)</li>
-    <li><strong>Semi-Supervised Granular Classification (SEMI)</strong> — ACM WebSci'20 (<a href="https://youtu.be/7X8pHrPn_ig" target="_blank" rel="noopener">Video</a>)</li>
-    <li><strong>Matching Networks for One-Shot Learning</strong> — Paper presentation at TWiML</li>
-  </ul>
-</section>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.bibtex-toggle');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = document.getElementById(btn.getAttribute('data-target'));
+        if (target) {
+          target.classList.toggle('open');
+        }
+      });
+    });
+  })();
+</script>

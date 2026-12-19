@@ -1,16 +1,17 @@
 # samujjwalsam.github.io
 
-Personal website of **Samujjwal Ghosh**, built with Markdown and native GitHub Pages (Jekyll).
+Personal academic &amp; research website of **Samujjwal Ghosh**, built with Markdown and native GitHub Pages (Jekyll).
 
 ## Structure (Where to Edit)
 
-- `_config.yml` — Site title, bio tagline, email, social links, and optional headshot path (`assets/img/avatar.jpg`).
-- `index.md` — Home page intro, research focus, and selected highlights.
-- `_data/publications.yml` — Publications list (set `selected: true` to show on the home page).
-- `_data/experience.yml` — Work experience and education timeline.
-- `_posts/YYYY-MM-DD-title.md` — Blog posts and paper summaries (drop any new Markdown file here).
-- `publications.md`, `notes.md`, `cv.md` — Top-level pages.
-- `assets/css/style.css` — Colors, typography, layout, and light/dark theme tokens.
+- `_config.yml` — Site title, tagline, email, social links, navigation, and optional headshot path (`assets/img/avatar.jpg`).
+- `index.md` — Home / About page: floating profile card, bio prose, Current Research Interests (with selected papers), and News &amp; Updates.
+- `_data/news.yml` — Reverse-chronological news feed (first 6 items show by default, rest expand via "Show more").
+- `_data/publications.yml` — Publications list with BibTeX entries (automatically grouped by year on `/publications/`).
+- `_data/experience.yml` — Work experience and education timeline rendered on `/cv/`.
+- `achievements.md` — Awards, invited talks, and international summer schools.
+- `_posts/YYYY-MM-DD-title.md` — Blog posts and paper summaries listed on `/notes/`.
+- `assets/css/style.css` — Layout, typography, and light/dark color tokens.
 
 ## Publishing to GitHub Pages
 

@@ -1,17 +1,17 @@
 title: "Samujjwal Ghosh"
-tagline: "Applied Scientist (Ph.D.) · LLMs, Agentic AI & Graph ML"
-description: "Personal website of Samujjwal Ghosh — Applied Scientist at Inception (G42), Abu Dhabi, working on Large Language Models, Agentic AI, and Reasoning."
+tagline: "Applied Scientist (NLP / LLM) · Inception AI, G42 · Abu Dhabi, UAE"
+description: "Personal website of Samujjwal Ghosh — Applied Scientist at Inception (G42), Abu Dhabi, working on Large Language Models, Agentic AI, and Graph ML."
 url: "https://samujjwalsam.github.io"
 baseurl: ""
 
 author:
   name: "Samujjwal Ghosh"
   role: "Applied Scientist (NLP / LLM)"
-  affiliation: "Inception, G42"
+  affiliation: "Inception AI, G42"
   location: "Abu Dhabi, UAE"
   email: "samujjwal.86@gmail.com"
   initials: "SG"
-  # To use a real headshot, place your photo at assets/img/avatar.jpg and uncomment the line below:
+  # To use a real headshot, place your photo at assets/img/avatar.jpg and uncomment below:
   # avatar: "/assets/img/avatar.jpg"
 
 social:
@@ -25,6 +25,8 @@ nav:
     url: "/"
   - title: "Publications"
     url: "/publications/"
+  - title: "Achievements"
+    url: "/achievements/"
   - title: "Notes"
     url: "/notes/"
   - title: "CV"
