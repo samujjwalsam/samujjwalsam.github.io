@@ -5,6 +5,10 @@
   venue: "Invited Talk · IIIT Kottayam"
   youtube_id: "7UVFRzocVQ8"
   description: "An intuitive introduction to Graph Neural Networks covering message passing, graph convolutions, and a live PyTorch hands-on session."
+  tags:
+    - "GNN"
+    - "PyTorch"
+    - "Tutorial"
   links:
     - label: "Hands-On Colab"
       url: "https://colab.research.google.com/drive/1DrnMJIBoRcZgExURp4YFscXTyoZOtjDn"
@@ -13,6 +17,9 @@
   venue: "Conference Talk · ACM SAC 2022"
   youtube_id: "D2HdpJWp8zs"
   description: "Presenting our approach to leveraging labeled data from related past disaster datasets via graph contrastive pre-training."
+  tags:
+    - "Contrastive Learning"
+    - "GNN"
   links:
     - label: "Paper (DOI)"
       url: "https://doi.org/10.1145/3477314.3507194"
@@ -21,4 +28,7 @@
   venue: "Conference Talk · ACM WebSci 2020"
   youtube_id: "7X8pHrPn_ig"
   description: "Presenting a semi-supervised granular classification framework designed for resource-constrained short texts."
+  tags:
+    - "Semi-Supervised"
+    - "Short-Text NLP"
   links: []

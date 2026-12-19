@@ -21,6 +21,11 @@ social:
   orcid: "https://orcid.org/0000-0003-2859-7358"
   calendly: "https://calendly.com/samujjwalsam/30min"
 
+# Optional: add a Formspree form ID (e.g., "xyzabcde") for silent in-page form submission.
+# Leave blank to open a pre-filled email draft via mailto on submit.
+contact:
+  formspree_id: ""
+
 nav:
   - title: "About"
     url: "/"
@@ -28,10 +33,6 @@ nav:
     url: "/publications/"
   - title: "Talks"
     url: "/talks/"
-  - title: "Achievements"
-    url: "/achievements/"
-  - title: "Notes"
-    url: "/notes/"
   - title: "CV"
     url: "/cv/"
 
@@ -40,7 +41,6 @@ markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
-permalink: /notes/:year/:month/:day/:title/
 
 exclude:
   - README.md

@@ -1,0 +1,221 @@
+---
+layout: default
+title: ""
+---
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="hero-eyebrow">{{ site.author.role }} · {{ site.author.affiliation }}</p>
+    <h1>{{ site.author.name }}, Ph.D.</h1>
+    <p class="hero-role">LLMs · Agentic AI · Advanced RAG · Graph ML · {{ site.author.location }}</p>
+    <p class="hero-bio">
+      I build Generative and Agentic AI systems from research to production. At <strong>Inception AI, G42</strong>, I work on open-weight multilingual and domain-specific LLMs (<em>Jais-2</em>, <em>Nanda</em>, <em>Sherkala</em>, <em>EnergyLLM</em>), reasoning-driven multi-agent workflows, and embedding-free RAG architectures.
+    </p>
+    <p class="hero-bio">
+      Previously, I engineered large-scale Graph Neural Networks at <strong>Intel</strong>, prototyped RAG systems at <strong>Goldman Sachs R&amp;D</strong>, and earned my Ph.D. in Machine Learning from <strong>IIT Hyderabad</strong> (M.Tech., <strong>IIT Kharagpur</strong>).
+    </p>
+  </div>
+
+  <div class="hero-side">
+    {% if site.author.avatar %}
+      <img class="hero-avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}">
+    {% else %}
+      <div class="hero-initials" aria-hidden="true">{{ site.author.initials }}</div>
+    {% endif %}
+    {% include social-icons.html size="lg" %}
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">News and Updates</h2>
+  <div class="card-panel">
+    <table class="news-table">
+      <tbody>
+        {% for item in site.data.news %}
+          <tr class="news-row{% if forloop.index > 5 %} is-hidden{% endif %}">
+            <td class="news-date">{{ item.date }}</td>
+            <td class="news-text">{{ item.text }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% if site.data.news.size > 5 %}
+      <button id="news-toggle" class="show-more-btn" type="button">Show more</button>
+      <script>
+        (function () {
+          var btn = document.getElementById('news-toggle');
+          if (!btn) return;
+          var expanded = false;
+          btn.addEventListener('click', function () {
+            expanded = !expanded;
+            var rows = document.querySelectorAll('.news-row');
+            for (var i = 5; i < rows.length; i++) {
+              rows[i].classList.toggle('is-hidden', !expanded);
+            }
+            btn.textContent = expanded ? 'Show less' : 'Show more';
+          });
+        })();
+      </script>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">What I Do</h2>
+  <div class="whatido-grid">
+    {% for item in site.data.whatido %}
+      <article class="whatido-card">
+        <div class="card-icon-badge" aria-hidden="true">
+          {% if item.icon == "llm" %}
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v2a4 4 0 0 0 8 0v-2h2a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4Z"/><path d="M9 12h6"/><path d="M12 9v6"/></svg>
+          {% elsif item.icon == "agents" %}
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4"/><path d="M17.5 10v4"/><path d="M6.5 10v4a3.5 3.5 0 0 0 3.5 3.5h4"/></svg>
+          {% else %}
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.6 7.5 15.4 7.5"/><path d="M7.5 8.6 10.8 15.4"/><path d="M16.5 8.6 13.2 15.4"/></svg>
+          {% endif %}
+        </div>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+        {% include tags.html tags=item.tags %}
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <h2>Experience Timeline</h2>
+    <a class="section-more" href="{{ '/cv/' | relative_url }}">Full CV →</a>
+  </div>
+  <ol class="exp-timeline">
+    {% for role in site.data.experience.roles %}
+      <li class="exp-item{% if role.current %} is-current{% endif %}">
+        <span class="exp-dot" aria-hidden="true"></span>
+        <div class="exp-card">
+          <div class="exp-header">
+            <span class="exp-role">{{ role.title }}</span>
+            <span class="exp-period">{{ role.period }}</span>
+          </div>
+          <div class="exp-org">{{ role.org }} · {{ role.location }}</div>
+          <p class="exp-summary">{{ role.summary }}</p>
+          {% include tags.html tags=role.tags %}
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <h2>Research Snapshot</h2>
+    <a class="section-more" href="{{ '/publications/' | relative_url }}">All publications →</a>
+  </div>
+  <div class="snapshot-grid">
+    {% for track in site.data.research %}
+      <article class="snapshot-card">
+        <div class="snapshot-header">
+          <span class="snapshot-meta">{{ track.period }} · {{ track.count }}</span>
+        </div>
+        <h3>{{ track.title }}</h3>
+        <p>{{ track.summary }}</p>
+        <ul class="snapshot-papers">
+          {% for p in track.papers %}
+            <li>
+              <span class="mini-badge">{{ p.badge }}</span>
+              {% if p.url and p.url != "" %}
+                <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>
+              {% else %}
+                <span>{{ p.title }}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+        {% include tags.html tags=track.tags %}
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header">
+    <h2>Teaching &amp; Talks</h2>
+    <a class="section-more" href="{{ '/talks/' | relative_url }}">All talks →</a>
+  </div>
+  {% include youtube-cards.html %}
+</section>
+
+<section class="section" id="contact">
+  <h2 class="section-title">Contact Me</h2>
+  <div class="contact-box">
+    <div class="contact-info">
+      <h3>Let's Connect</h3>
+      <p>
+        I'm always glad to discuss Large Language Models, Agentic AI, research collaborations, startup advisory, or mentoring. Based in {{ site.author.location }}.
+      </p>
+      <div class="contact-quick-links">
+        <a class="btn-secondary" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+        {% if site.social.calendly %}
+          <a class="btn-secondary" href="{{ site.social.calendly }}" target="_blank" rel="noopener">Book a 30-min Chat</a>
+        {% endif %}
+      </div>
+      {% include social-icons.html size="lg" %}
+    </div>
+
+    <form id="contact-form" class="contact-form" data-email="{{ site.author.email }}" data-formspree="{{ site.contact.formspree_id }}">
+      <div class="form-row">
+        <label for="cf-name">Name</label>
+        <input id="cf-name" name="name" type="text" placeholder="Your name" required>
+      </div>
+      <div class="form-row">
+        <label for="cf-email">Email</label>
+        <input id="cf-email" name="email" type="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="cf-message">Message</label>
+        <textarea id="cf-message" name="message" rows="4" placeholder="What would you like to discuss?" required></textarea>
+      </div>
+      <button class="btn-primary" type="submit">Send Message</button>
+      <p id="cf-status" class="form-status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+      var status = document.getElementById('cf-status');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('cf-name').value.trim();
+        var email = document.getElementById('cf-email').value.trim();
+        var message = document.getElementById('cf-message').value.trim();
+        var formspreeId = (form.getAttribute('data-formspree') || '').trim();
+        var targetEmail = form.getAttribute('data-email');
+
+        if (formspreeId) {
+          var endpoint = 'https://' + 'formspree.io/f/' + formspreeId;
+          status.textContent = 'Sending...';
+          fetch(endpoint, {
+            method: 'POST',
+            headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name: name, email: email, message: message })
+          }).then(function (res) {
+            if (res.ok) {
+              status.textContent = 'Message sent! Thank you for reaching out.';
+              form.reset();
+            } else {
+              status.textContent = 'Could not send via form. Please email ' + targetEmail + ' directly.';
+            }
+          }).catch(function () {
+            status.textContent = 'Network error. Please email ' + targetEmail + ' directly.';
+          });
+        } else {
+          var subject = encodeURIComponent('Website Inquiry from ' + name);
+          var body = encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message);
+          window.location.href = 'mailto:' + targetEmail + '?subject=' + subject + '&body=' + body;
+          status.textContent = 'Opening your email app with a pre-filled message...';
+        }
+      });
+    })();
+  </script>
+</section>

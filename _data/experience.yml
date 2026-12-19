@@ -5,6 +5,12 @@ roles:
     period: "Aug 2023 – Present"
     current: true
     summary: "Training open-weight multilingual & domain LLMs (Jais-2, Nanda, Sherkala, EnergyLLM), improving instruction following by 2.5× via model merging, and architecting production Agentic-AI & embedding-free RAG workflows for Abu Dhabi Government and FAB."
+    tags:
+      - "LLMs"
+      - "Agentic AI"
+      - "RAG / RAT"
+      - "vLLM"
+      - "NVIDIA NeMo"
 
   - title: "Machine Learning Engineer (Graph ML, GNN)"
     org: "Intel"
@@ -12,6 +18,11 @@ roles:
     period: "Feb 2022 – Jun 2023"
     current: false
     summary: "Cut GNN training time by ~40% on 110M+ node enterprise graphs using shaDow-GNN, accelerated E-GraphSAGE by 2.8×, and optimized inference via BF16 quantization and ONNX."
+    tags:
+      - "Graph ML"
+      - "shaDow-GNN"
+      - "BF16"
+      - "ONNX"
 
   - title: "Research Intern"
     org: "Goldman Sachs R&D"
@@ -19,6 +30,10 @@ roles:
     period: "May 2021 – Aug 2021"
     current: false
     summary: "Prototyped end-to-end Retrieval-Augmented Generation and Fusion-in-Decoder QA systems using T5 and BART, improving LLM performance by 5% with self-supervised pretraining."
+    tags:
+      - "RAG"
+      - "Fusion-in-Decoder"
+      - "T5 / BART"
 
   - title: "Machine Learning Advisor"
     org: "SpoonShot"
@@ -26,6 +41,9 @@ roles:
     period: "Apr 2020 – Dec 2021"
     current: false
     summary: "Advised a food-tech startup on applied Machine Learning and NLP modeling."
+    tags:
+      - "Advisory"
+      - "Applied NLP"
 
   - title: "Software Engineer"
     org: "Veritas (formerly Symantec)"
@@ -33,6 +51,9 @@ roles:
     period: "Jul 2012 – Jan 2016"
     current: false
     summary: "Engineered security features and built an automated security test suite (650+ tests) for NetBackup."
+    tags:
+      - "Security Engineering"
+      - "Systems"
 
 education:
   - degree: "Ph.D. in Machine Learning (CSE)"

@@ -11,8 +11,9 @@
         <div class="talk-venue">{{ talk.venue }}</div>
         <h3>{{ talk.title }}</h3>
         <p>{{ talk.description }}</p>
+        {% include tags.html tags=talk.tags %}
         {% if talk.links.size > 0 %}
-          <div class="pub-actions">
+          <div class="pub-actions" style="margin-top: 0.65rem;">
             {% for link in talk.links %}
               <a class="pub-btn" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
             {% endfor %}

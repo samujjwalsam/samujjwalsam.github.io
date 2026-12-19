@@ -1,0 +1,35 @@
+# Cards rendered in the "What I Do" section on the home page.
+# Supported icons: "llm", "agents", "graph"
+
+- icon: "llm"
+  title: "LLM Training & Optimization"
+  description: "Multi-GPU/multi-node training, bilingual adaptation, model merging (2.5× instruction-following gains), rubric-based evaluation, and high-throughput serving of open-weight LLMs."
+  tags:
+    - "NVIDIA NeMo"
+    - "MS-Swift"
+    - "mergekit"
+    - "vLLM"
+    - "SGLang"
+    - "LightEval"
+
+- icon: "agents"
+  title: "Agentic AI & Advanced RAG"
+  description: "Production-grade workflow-driven agents, tool-calling orchestration, multi-step reasoning (ReAct, Tree-of-Thought), deep-research agents, and embedding-free RAG with RAT."
+  tags:
+    - "ReAct"
+    - "Tree-of-Thought"
+    - "LangChain"
+    - "Embedding-Free RAG"
+    - "RAT"
+    - "Tool Calling"
+
+- icon: "graph"
+  title: "Graph ML & Efficiency"
+  description: "Scalable Graph Neural Networks on 110M+ node enterprise graphs (~40% faster training), domain adaptation under limited supervision, and quantized low-latency inference."
+  tags:
+    - "PyTorch"
+    - "shaDow-GNN"
+    - "E-GraphSAGE"
+    - "BF16"
+    - "ONNX"
+    - "Domain Adaptation"
