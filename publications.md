@@ -4,6 +4,7 @@ title: Publications
 permalink: /publications/
 ---
 
+<!-- Publications page: reads `_data/publications.yml` and groups entries automatically by `year`. -->
 <header class="page-header">
   <h1>Publications</h1>
   <p class="page-subtitle">
@@ -38,10 +39,10 @@ permalink: /publications/
 </section>
 {% endfor %}
 
+<!-- Toggles inline BibTeX code blocks when a paper's "BibTeX" button is clicked -->
 <script>
 (function () {
-  var buttons = document.querySelectorAll('.bibtex-toggle');
-  buttons.forEach(function (btn) {
+  document.querySelectorAll('.bibtex-toggle').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var target = document.getElementById(btn.getAttribute('data-target'));
       if (target) target.classList.toggle('open');

@@ -1,11 +1,16 @@
+<!-- Base layout shared by all pages (index.html, publications.md, talks.md, cv.md) -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | truncate: 160 }}">
+  <title>{% if page.title and page.title != "" %}{{ page.title }} · {{ site.author.name }}{% else %}{{ site.author.name }}{% endif %}</title>
+  <!-- Auto-generated from `_config.yml` author fields unless overridden by `page.description` -->
+  {% capture default_desc %}{{ site.author.name }} — {{ site.author.role }} at {{ site.author.affiliation }}, {{ site.author.location }}. {{ site.author.focus }}.{% endcapture %}
+  <meta name="description" content="{{ page.description | default: default_desc | strip_html | normalize_whitespace | truncate: 160 }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+  <!-- Pre-paint theme script: applies saved or OS dark mode before CSS renders to avoid flash -->
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
@@ -17,11 +22,18 @@
   </script>
 </head>
 <body>
+  <!-- Sticky top navigation bar -->
   {% include header.html %}
+
+  <!-- Main page content injected by Jekyll -->
   <main class="container main-content">
     {{ content }}
   </main>
+
+  <!-- Site footer -->
   {% include footer.html %}
+
+  <!-- Dark / Light mode toggle handler (persists user choice in localStorage) -->
   <script>
     (function () {
       var btn = document.getElementById('theme-toggle');

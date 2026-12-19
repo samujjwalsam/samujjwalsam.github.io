@@ -35,11 +35,9 @@ samujjwalsam.github.io/
 
 ## 2. Editing Content (YAML & Markdown)
 
-### A. Profile, Social Links, Headshot & Contact Form (`_config.yml`)
+### A. Profile, Social Links & Headshot (`_config.yml`)
 - **Add a headshot:** Save your square portrait to `assets/img/avatar.jpg` and uncomment `avatar: "/assets/img/avatar.jpg"` in `_config.yml`.
-- **Contact Form behavior:**
-  - By default (`formspree_id: ""`), clicking **Send Message** opens the visitor's email client with a pre-filled message to `samujjwal.86@gmail.com`.
-  - For silent in-page form delivery without opening an email app, create a free form on Formspree and paste your form ID into `contact.formspree_id` in `_config.yml`.
+- **Contact Me section:** Styled with its own tinted surface (`--contact-bg` and `--contact-border` in `assets/css/style.css`). Update the email or Calendly URL in `_config.yml` (comment out `calendly:` to hide the booking button).
 
 ### B. Universal Tags (Works Across Components)
 Every major data file supports a `tags:` list rendered via `_includes/tags.html`:

@@ -3,19 +3,25 @@ layout: default
 title: ""
 ---
 
+<!-- =========================================================================
+     1. HERO / INTRO
+     Bio prose is edited below; name, role, affiliation, avatar & social icons
+     come from `_config.yml`.
+     ========================================================================= -->
 <section class="hero">
   <div class="hero-text">
     <p class="hero-eyebrow">{{ site.author.role }} · {{ site.author.affiliation }}</p>
     <h1>{{ site.author.name }}, Ph.D.</h1>
-    <p class="hero-role">LLMs · Agentic AI · Advanced RAG · Graph ML · {{ site.author.location }}</p>
+    <p class="hero-role">{{ site.author.focus }} · {{ site.author.location }}</p>
     <p class="hero-bio">
-      I build Generative and Agentic AI systems from research to production. At <strong>Inception AI, G42</strong>, I work on open-weight multilingual and domain-specific LLMs (<em>Jais-2</em>, <em>Nanda</em>, <em>Sherkala</em>, <em>EnergyLLM</em>), reasoning-driven multi-agent workflows, and embedding-free RAG architectures.
+      I build Generative and Agentic AI systems from research to production. At <strong>{{ site.author.affiliation }}</strong>, I work on open-weight multilingual and domain-specific LLMs (<em>Jais-2</em>, <em>Nanda</em>, <em>Sherkala</em>, <em>EnergyLLM</em>), reasoning-driven multi-agent workflows, and embedding-free RAG architectures.
     </p>
     <p class="hero-bio">
       Previously, I engineered large-scale Graph Neural Networks at <strong>Intel</strong>, prototyped RAG systems at <strong>Goldman Sachs R&amp;D</strong>, and earned my Ph.D. in Machine Learning from <strong>IIT Hyderabad</strong> (M.Tech., <strong>IIT Kharagpur</strong>).
     </p>
   </div>
 
+  <!-- Right column: portrait (or SG monogram fallback) + larger social logos -->
   <div class="hero-side">
     {% if site.author.avatar %}
       <img class="hero-avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}">
@@ -26,6 +32,10 @@ title: ""
   </div>
 </section>
 
+<!-- =========================================================================
+     2. NEWS AND UPDATES
+     Data source: `_data/news.yml` (first 5 items show by default).
+     ========================================================================= -->
 <section class="section">
   <h2 class="section-title">News and Updates</h2>
   <div class="card-panel">
@@ -60,6 +70,10 @@ title: ""
   </div>
 </section>
 
+<!-- =========================================================================
+     3. WHAT I DO
+     Data source: `_data/whatido.yml` (supports `icon`: llm | agents | graph, plus `tags`).
+     ========================================================================= -->
 <section class="section">
   <h2 class="section-title">What I Do</h2>
   <div class="whatido-grid">
@@ -82,6 +96,10 @@ title: ""
   </div>
 </section>
 
+<!-- =========================================================================
+     4. EXPERIENCE TIMELINE
+     Data source: `_data/experience.yml` (shared with `/cv/`).
+     ========================================================================= -->
 <section class="section">
   <div class="section-header">
     <h2>Experience Timeline</h2>
@@ -105,6 +123,10 @@ title: ""
   </ol>
 </section>
 
+<!-- =========================================================================
+     5. RESEARCH SNAPSHOT
+     Data source: `_data/research.yml`.
+     ========================================================================= -->
 <section class="section">
   <div class="section-header">
     <h2>Research Snapshot</h2>
@@ -136,6 +158,10 @@ title: ""
   </div>
 </section>
 
+<!-- =========================================================================
+     6. TEACHING & TALKS
+     Data source: `_data/talks.yml` rendered by `_includes/youtube-cards.html`.
+     ========================================================================= -->
 <section class="section">
   <div class="section-header">
     <h2>Teaching &amp; Talks</h2>
@@ -144,6 +170,10 @@ title: ""
   {% include youtube-cards.html %}
 </section>
 
+<!-- =========================================================================
+     7. CONTACT ME
+     Tinted surface styled via `--contact-bg` & `--contact-border` in style.css.
+     ========================================================================= -->
 <section class="section" id="contact">
   <div class="contact-box">
     <div class="contact-info">

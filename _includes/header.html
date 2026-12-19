@@ -1,8 +1,10 @@
+<!-- Sticky top navigation bar; links are configured under `nav:` in _config.yml -->
 <header class="site-header">
   <div class="container header-inner">
-    <a class="site-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="site-brand" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
     <nav class="site-nav" aria-label="Primary navigation">
       {% for item in site.nav %}
+        <!-- Highlight the active tab based on the current page URL -->
         {% assign is_active = false %}
         {% if item.url == '/' and page.url == '/' %}
           {% assign is_active = true %}
@@ -11,6 +13,7 @@
         {% endif %}
         <a href="{{ item.url | relative_url }}" class="nav-link{% if is_active %} active{% endif %}">{{ item.title }}</a>
       {% endfor %}
+      <!-- Color theme toggle button wired in _layouts/default.html -->
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
     </nav>
   </div>

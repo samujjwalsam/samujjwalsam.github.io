@@ -1,19 +1,26 @@
-title: "Samujjwal Ghosh"
-tagline: "Applied Scientist (Ph.D.) · LLMs, Agentic AI & Graph ML"
-description: "Personal website of Samujjwal Ghosh — Applied Scientist at Inception AI (G42), Abu Dhabi, working on Large Language Models, Agentic AI, RAG, and Graph ML."
-url: "https://samujjwalsam.github.io"
-baseurl: ""
+# ==============================================================================
+# Site Configuration (_config.yml) — Single Source of Truth
+# Edit your name, role, affiliation, focus, or links here ONCE; every page,
+# header, footer, and SEO meta tag updates automatically.
+# ==============================================================================
 
+url: "https://samujjwalsam.github.io"
+baseurl: "" # Keep empty for root user site (<username>.github.io)
+
+# Author details (used in <title>, <meta description>, Header, Hero, Contact, Footer)
 author:
   name: "Samujjwal Ghosh"
-  role: "Applied Scientist (NLP / LLM)"
-  affiliation: "Inception AI, G42"
+  role: "Senior Applied Scientist (NLP / LLM)"
+  affiliation: "Inception42 (A G42 Company)"
   location: "Abu Dhabi, UAE"
+  focus: "LLMs · Agentic AI · Advanced RAG · Graph ML"
   email: "samujjwal.86@gmail.com"
-  initials: "SG"
+  initials: "SG" # Fallback monogram shown when `avatar` is not set
   # To use a real headshot, place your photo at assets/img/avatar.jpg and uncomment below:
   # avatar: "/assets/img/avatar.jpg"
 
+# Social links rendered by _includes/social-icons.html and _includes/footer.html
+# Remove or comment out any entry to hide its icon
 social:
   github: "https://github.com/SamujjwalSam"
   linkedin: "https://www.linkedin.com/in/samujjwal/"
@@ -21,6 +28,7 @@ social:
   orcid: "https://orcid.org/0000-0003-2859-7358"
   calendly: "https://calendly.com/samujjwalsam/30min"
 
+# Top navigation bar tabs (rendered in this exact order by _includes/header.html)
 nav:
   - title: "About"
     url: "/"
@@ -31,12 +39,13 @@ nav:
   - title: "CV"
     url: "/cv/"
 
-# GitHub Pages native Jekyll settings
+# GitHub Pages native Markdown engine (zero external plugins required)
 markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
 
+# Files kept in the repo for documentation/tooling but excluded from the live website
 exclude:
   - README.md
   - Gemfile

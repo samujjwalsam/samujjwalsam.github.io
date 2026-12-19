@@ -4,6 +4,7 @@ title: CV
 permalink: /cv/
 ---
 
+<!-- CV page: Experience and Education are driven by `_data/experience.yml`. -->
 <header class="page-header">
 <h1>Curriculum Vitae</h1>
 <p class="page-subtitle">Applied Scientist (Ph.D. in Machine Learning) specializing in Large Language Models, Agentic AI, RAG, and Graph Neural Networks.</p>
@@ -47,6 +48,7 @@ permalink: /cv/
 </div>
 </section>
 
+<!-- Edit Technical Focus and Selected Recognition directly below -->
 <section class="section">
 <h2 class="section-title">Technical Focus</h2>
 <div class="card-panel">
@@ -62,7 +64,7 @@ permalink: /cv/
 <h2 class="section-title">Selected Recognition</h2>
 <div class="card-panel">
 <ul>
-<li><strong>Team Award</strong> — Inception AI, G42 for open multilingual LLM releases (Jais-2, Nanda, Sherkala).</li>
+<li><strong>Team Award</strong> — Inception42 (A G42 Company) for open multilingual LLM releases (Jais-2, Nanda, Sherkala).</li>
 <li><strong>Intel Incubation Selection (~4% acceptance rate)</strong> &amp; Special Recognitions — Scalable GNN compute optimization at Intel.</li>
 <li><strong>International Summer Schools</strong> — Deep Learning &amp; Reinforcement Learning Summer School (Canada), BMS Summer School (Germany), Alan Turing Data Study Group (UK).</li>
 <li><strong>Applause Award</strong> — Security engineering and test automation at Veritas / Symantec.</li>
