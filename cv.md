@@ -6,7 +6,10 @@ permalink: /cv/
 
 <!-- CV page: pulls role/affiliation/focus from `_config.yml`, Experience/Education from `_data/experience.yml`, and Technical Focus from `_data/whatido.yml`. -->
 <header class="page-header">
+<div class="page-header-row">
 <h1>Curriculum Vitae</h1>
+<a class="btn-primary" href="{{ '/assets/Samujjwal_Ghosh_CV.pdf' | relative_url }}" target="_blank" rel="noopener">View PDF</a>
+</div>
 <p class="page-subtitle">{{ site.author.role }} (Ph.D. in Machine Learning) · {{ site.author.affiliation }} · {{ site.author.focus }}</p>
 </header>
 

@@ -73,6 +73,20 @@ Add new papers at the top with `id`, `title`, `authors`, `venue`, `badge`, `year
 ### H. YouTube Talks (`_data/talks.yml`)
 Add a talk with its 11-character `youtube_id`. Thumbnails and direct inline playback are handled automatically by `_includes/youtube-cards.html`.
 
+### I. Reusable Highlight Callout (`_includes/highlight.html`)
+Drop a highlighted callout box onto any page whenever you want to feature a release, talk, or announcement:
+
+```liquid
+{% include highlight.html
+   badge="Featured"
+   title="Highlight Heading"
+   text="Short description with optional <strong>bold</strong> or links."
+   cta_label="Learn More"
+   cta_url="/publications/"
+%}
+```
+Pass `variant="subtle"` for a neutral card background instead of the accent tint.
+
 ## 3. Customizing Formatting, Colors & Layout (`assets/css/style.css`)
 
 - **Colors & Light/Dark Mode:** Edit CSS variables in `:root` (light) and `[data-theme="dark"]` (dark): `--accent`, `--bg`, `--bg-subtle`, `--surface`, `--border`, `--text`.

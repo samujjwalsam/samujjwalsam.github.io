@@ -1,5 +1,6 @@
-# Add new YouTube talks or tutorials here.
-# Just provide the YouTube video ID — thumbnails and inline playback are generated automatically.
+# Add new talks or tutorials here.
+# - Include `youtube_id` (11-char ID) for a playable thumbnail embed.
+# - Omit `youtube_id` (or leave it "") for a non-video talk card with a clean presentation banner.
 
 - title: "Introductory Graph Neural Networks (with Hands-On)"
   venue: "Invited Talk · IIIT Kottayam"
@@ -31,4 +32,33 @@
   tags:
     - "Semi-Supervised"
     - "Short-Text NLP"
+  links: []
+
+# Sample 4th YouTube talk to preview multi-row layout — replace `youtube_id` and details when ready
+- title: "Sample 4th YouTube Talk (Replace Video ID)"
+  venue: "Invited Talk · Demo Placeholder"
+  youtube_id: "7UVFRzocVQ8"
+  description: "Preview card showing how a 4th YouTube talk wraps cleanly onto the second row."
+  tags:
+    - "LLMs"
+    - "Preview"
+  links: []
+
+# Non-video talk examples (no `youtube_id` -> renders a clean presentation banner)
+- title: "Practical Use of AI & Large Language Models"
+  venue: "Invited Talk · IIT Delhi – Abu Dhabi (IITD-AD)"
+  youtube_id: ""
+  description: "Discussed real-world applications of Generative AI, open-weight LLMs, and agentic workflows."
+  tags:
+    - "LLMs"
+    - "Applied AI"
+  links: []
+
+- title: "Matching Networks for One-Shot Learning"
+  venue: "Paper Presentation · TWiML"
+  youtube_id: ""
+  description: "Presented the Matching Networks paper covering metric-based meta-learning and few-shot classification."
+  tags:
+    - "Few-Shot Learning"
+    - "Reading Group"
   links: []

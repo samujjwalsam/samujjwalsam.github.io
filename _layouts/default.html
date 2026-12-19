@@ -8,7 +8,8 @@
   <!-- Auto-generated from `_config.yml` author fields unless overridden by `page.description` -->
   {% capture default_desc %}{{ site.author.name }} — {{ site.author.role }} at {{ site.author.affiliation }}, {{ site.author.location }}. {{ site.author.focus }}.{% endcapture %}
   <meta name="description" content="{{ page.description | default: default_desc | strip_html | normalize_whitespace | truncate: 160 }}">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <!-- Cache-busted on every GitHub Pages build so browsers always load fresh CSS -->
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
   <!-- Pre-paint theme script: applies saved or OS dark mode before CSS renders to avoid flash -->
   <script>

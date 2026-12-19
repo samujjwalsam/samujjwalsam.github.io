@@ -11,7 +11,12 @@ permalink: /talks/
 </header>
 
 <section class="section">
-  <h2 class="section-title">Recorded Talks &amp; Tutorials</h2>
+  <h2 class="section-title">Recorded Talks &amp; Presentations</h2>
+  {% include highlight.html
+     badge="Recent Talk"
+     title="Invited Talk at IIT Delhi – Abu Dhabi (IITD-AD)"
+     text="Gave a talk at IITD-AD on the practical use of AI and Large Language Models."
+  %}
   {% include youtube-cards.html %}
 </section>
 

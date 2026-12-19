@@ -1,17 +1,26 @@
 <!--
-  Lite YouTube embed grid driven by `_data/talks.yml`.
-  Shows each video's thumbnail + play button first for fast page load;
-  clicking swaps the thumbnail for an inline playable YouTube iframe.
+  Talks & Tutorials grid driven by `_data/talks.yml`.
+  - If `talk.youtube_id` is set: shows a YouTube thumbnail + play button that swaps to an inline iframe on click.
+  - If `talk.youtube_id` is blank/omitted: renders a clean matching 16:9 presentation banner.
 -->
 <div class="talks-grid">
   {% for talk in site.data.talks %}
     <article class="talk-card">
-      <div class="yt-embed" data-youtube-id="{{ talk.youtube_id }}" data-title="{{ talk.title | escape }}" role="button" tabindex="0" aria-label="Play {{ talk.title | escape }}">
-        <img class="yt-thumb" alt="{{ talk.title | escape }} video thumbnail" loading="lazy">
-        <button class="yt-play-btn" type="button" aria-label="Play video">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
-        </button>
-      </div>
+      {% if talk.youtube_id and talk.youtube_id != "" %}
+        <div class="yt-embed" data-youtube-id="{{ talk.youtube_id }}" data-title="{{ talk.title | escape }}" role="button" tabindex="0" aria-label="Play {{ talk.title | escape }}">
+          <img class="yt-thumb" alt="{{ talk.title | escape }} video thumbnail" loading="lazy">
+          <button class="yt-play-btn" type="button" aria-label="Play video">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+          </button>
+        </div>
+      {% else %}
+        <div class="talk-no-video" aria-hidden="true">
+          <div class="talk-no-video-icon">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg>
+          </div>
+          <span class="talk-no-video-label">Talk / Presentation</span>
+        </div>
+      {% endif %}
       <div class="talk-body">
         <div class="talk-venue">{{ talk.venue }}</div>
         <h3>{{ talk.title }}</h3>

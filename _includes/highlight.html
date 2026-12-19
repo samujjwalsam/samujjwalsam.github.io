@@ -1,0 +1,43 @@
+<!--
+  Reusable Highlight / Callout Component (_includes/highlight.html)
+  Drop this anywhere in index.html, publications.md, talks.md, or cv.md.
+
+  Parameters:
+    badge     (optional) - Small pill label at top-left, e.g. "Featured", "New", "Hiring"
+    title     (optional) - Bold heading inside the highlight box
+    text      (required) - Main message (supports inline HTML like <strong> or <a>)
+    cta_label (optional) - Button text (requires cta_url)
+    cta_url   (optional) - Button link URL
+    variant   (optional) - "accent" (default, blue-tinted) or "subtle" (neutral surface)
+
+  Example:
+    {% include highlight.html
+       badge="Featured"
+       title="Open-Weight LLM Releases"
+       text="Check out Jais-2, Nanda, and Sherkala on Hugging Face."
+       cta_label="View Publications"
+       cta_url="/publications/"
+    %}
+-->
+<aside class="highlight-box{% if include.variant == 'subtle' %} highlight-subtle{% endif %}">
+  <div class="highlight-content">
+    {% if include.badge %}
+      <span class="highlight-badge">{{ include.badge }}</span>
+    {% endif %}
+    {% if include.title %}
+      <h3 class="highlight-title">{{ include.title }}</h3>
+    {% endif %}
+    {% if include.text %}
+      <p class="highlight-text">{{ include.text }}</p>
+    {% endif %}
+  </div>
+  {% if include.cta_label and include.cta_url %}
+    {% assign is_external = false %}
+    {% if include.cta_url contains 'http' %}
+      {% assign is_external = true %}
+    {% endif %}
+    <div class="highlight-action">
+      <a class="btn-primary" href="{% if is_external %}{{ include.cta_url }}{% else %}{{ include.cta_url | relative_url }}{% endif %}"{% if is_external %} target="_blank" rel="noopener"{% endif %}>{{ include.cta_label }}</a>
+    </div>
+  {% endif %}
+</aside>
