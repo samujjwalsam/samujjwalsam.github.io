@@ -3,31 +3,36 @@ roles:
     org: "Inception AI, G42"
     location: "Abu Dhabi, UAE"
     period: "Aug 2023 – Present"
-    summary: "Training and optimizing open-weight multilingual and domain-specific LLMs (Jais-2, Nanda, Sherkala, EnergyLLM) and architecting production Agentic-AI and embedding-free RAG systems."
+    current: true
+    summary: "Training open-weight multilingual & domain LLMs (Jais-2, Nanda, Sherkala, EnergyLLM), improving instruction following by 2.5× via model merging, and architecting production Agentic-AI & embedding-free RAG workflows for Abu Dhabi Government and FAB."
 
   - title: "Machine Learning Engineer (Graph ML, GNN)"
     org: "Intel"
     location: "India"
     period: "Feb 2022 – Jun 2023"
-    summary: "Engineered scalable Graph Neural Network pipelines for 110M+ node enterprise graphs, improving training efficiency and ONNX/BF16 inference latency."
+    current: false
+    summary: "Cut GNN training time by ~40% on 110M+ node enterprise graphs using shaDow-GNN, accelerated E-GraphSAGE by 2.8×, and optimized inference via BF16 quantization and ONNX."
 
   - title: "Research Intern"
     org: "Goldman Sachs R&D"
     location: "India"
     period: "May 2021 – Aug 2021"
-    summary: "Prototyped end-to-end Retrieval-Augmented Generation and Fusion-in-Decoder QA systems using autoregressive LLMs (T5, BART)."
+    current: false
+    summary: "Prototyped end-to-end Retrieval-Augmented Generation and Fusion-in-Decoder QA systems using T5 and BART, improving LLM performance by 5% with self-supervised pretraining."
 
   - title: "Machine Learning Advisor"
     org: "SpoonShot"
     location: "Remote"
     period: "Apr 2020 – Dec 2021"
+    current: false
     summary: "Advised a food-tech startup on applied Machine Learning and NLP modeling."
 
   - title: "Software Engineer"
     org: "Veritas (formerly Symantec)"
     location: "Pune, India"
     period: "Jul 2012 – Jan 2016"
-    summary: "Built security features and an automated test suite (650+ tests) for NetBackup."
+    current: false
+    summary: "Engineered security features and built an automated security test suite (650+ tests) for NetBackup."
 
 education:
   - degree: "Ph.D. in Machine Learning (CSE)"

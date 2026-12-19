@@ -1,5 +1,5 @@
 # Add new publications at the top of this list.
-# Publications are automatically grouped by year on the Publications page.
+# Publications are automatically grouped by year on /publications/.
 
 - id: "anwar2026jais2"
   title: "Jais 2: A Family of Arabic-Centric Open Large Language Models"
@@ -8,7 +8,11 @@
   badge: "EMNLP'26"
   year: 2026
   links:
-    - label: "Models"
+    - label: "Paper (PDF)"
+      url: "https://irep.mbzuai.ac.ae/bitstreams/c79c79ed-e8ce-4c00-a36b-7328d13b436a/download"
+    - label: "Model (8B)"
+      url: "https://huggingface.co/inception42/Jais-2-8B-Chat"
+    - label: "Jais Collection"
       url: "https://huggingface.co/collections/inceptionai/jais-family-66add8bb9c381f5492ddb6f4"
   bibtex: |
     @inproceedings{anwar2026jais2familyarabiccentric,
@@ -28,8 +32,10 @@
   badge: "EACL'26"
   year: 2026
   links:
-    - label: "arXiv"
+    - label: "Paper (arXiv)"
       url: "https://arxiv.org/abs/2504.06011"
+    - label: "Model (10B)"
+      url: "https://huggingface.co/IFM/Llama-3-Nanda-10B-Chat"
   bibtex: |
     @inproceedings{singh2025nanda,
       title={Nanda Family: Open-Weights Generative Large Language Models for Hindi},
@@ -48,8 +54,10 @@
   badge: "COLM'25"
   year: 2025
   links:
-    - label: "arXiv"
+    - label: "Paper (arXiv)"
       url: "https://arxiv.org/abs/2503.01493"
+    - label: "Model (8B)"
+      url: "https://huggingface.co/inception42/Llama-3.1-Sherkala-8B-Chat"
   bibtex: |
     @inproceedings{koto2025llama31sherkala8bchatopenlargelanguage,
       title={Sherkala-Chat: Building a State-of-the-Art LLM for Kazakh in a Moderately Resourced Setting},
@@ -65,7 +73,9 @@
   venue: "ADIPEC 2025"
   badge: "ADIPEC'25"
   year: 2025
-  links: []
+  links:
+    - label: "EnergyLLM Overview"
+      url: "https://inceptionai.ai/2024/10/15/aiq-and-inception-announce-strategic-partnership-to-revolutionize-ai-solutions-for-the-energy-sector/index.html"
   bibtex: |
     @inproceedings{adipec25,
       title={Assessing The Capabilities Of Large Language Models For Oil And Gas Industry Applications},
@@ -81,7 +91,7 @@
   badge: "ICML'24"
   year: 2024
   links:
-    - label: "OpenReview"
+    - label: "Paper (OpenReview)"
       url: "https://openreview.net/forum?id=XfA4HYYGLz"
   bibtex: |
     @inproceedings{gosal2024bilingualadaptationmonolingualfoundation,
@@ -99,7 +109,7 @@
   badge: "IEEE T-CSS"
   year: 2023
   links:
-    - label: "DOI"
+    - label: "Paper (DOI)"
       url: "https://doi.org/10.1109/TCSS.2022.3159109"
   bibtex: |
     @article{ghosh2021unsupervised,
@@ -120,7 +130,7 @@
   badge: "WebSci'22"
   year: 2022
   links:
-    - label: "DOI"
+    - label: "Paper (DOI)"
       url: "https://doi.org/10.1145/3501247.3531561"
   bibtex: |
     @inproceedings{ghosh2022GNoM,
@@ -138,7 +148,7 @@
   badge: "SAC'22"
   year: 2022
   links:
-    - label: "DOI"
+    - label: "Paper (DOI)"
       url: "https://doi.org/10.1145/3477314.3507194"
     - label: "Talk"
       url: "https://youtu.be/D2HdpJWp8zs"
@@ -158,7 +168,7 @@
   badge: "WWW'18"
   year: 2018
   links:
-    - label: "DOI"
+    - label: "Paper (DOI)"
       url: "https://doi.org/10.1145/3184558.3191621"
   bibtex: |
     @inproceedings{ghosh2018class,

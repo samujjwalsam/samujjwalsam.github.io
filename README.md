@@ -1,15 +1,16 @@
 # samujjwalsam.github.io
 
-Personal academic &amp; research website of **Samujjwal Ghosh**, built with Markdown and native GitHub Pages (Jekyll).
+Personal website of **Samujjwal Ghosh**, built with Markdown and native GitHub Pages (Jekyll).
 
 ## Structure (Where to Edit)
 
-- `_config.yml` — Site title, tagline, email, social links, navigation, and optional headshot path (`assets/img/avatar.jpg`).
-- `index.md` — Home / About page: floating profile card, bio prose, Current Research Interests (with selected papers), and News &amp; Updates.
-- `_data/news.yml` — Reverse-chronological news feed (first 6 items show by default, rest expand via "Show more").
-- `_data/publications.yml` — Publications list with BibTeX entries (automatically grouped by year on `/publications/`).
-- `_data/experience.yml` — Work experience and education timeline rendered on `/cv/`.
-- `achievements.md` — Awards, invited talks, and international summer schools.
+- `_config.yml` — Name, role, email, social links (including Calendly), navigation, and optional headshot path (`assets/img/avatar.jpg`).
+- `index.md` — Home page: Intro + SVG social icons, News & Updates, What I Do (capability cards + tech tags), Experience Timeline, Research Snapshot, Teaching & Talks, and Contact Me.
+- `_data/news.yml` — Reverse-chronological news feed (first 5 show by default; older items expand with "Show more").
+- `_data/publications.yml` — Publications with Paper, Model, and BibTeX links (grouped automatically by year on `/publications/`).
+- `_data/talks.yml` — YouTube talks and tutorials (just add a `youtube_id` to render a playable thumbnail embed).
+- `_data/experience.yml` — Work experience timeline and education rendered on both the home page and `/cv/`.
+- `publications.md`, `talks.md`, `achievements.md`, `notes.md`, `cv.md` — Top-level pages.
 - `_posts/YYYY-MM-DD-title.md` — Blog posts and paper summaries listed on `/notes/`.
 - `assets/css/style.css` — Layout, typography, and light/dark color tokens.
 

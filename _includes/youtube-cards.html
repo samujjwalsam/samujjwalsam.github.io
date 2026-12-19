@@ -1,0 +1,59 @@
+<div class="talks-grid">
+  {% for talk in site.data.talks %}
+    <article class="talk-card">
+      <div class="yt-embed" data-youtube-id="{{ talk.youtube_id }}" data-title="{{ talk.title | escape }}" role="button" tabindex="0" aria-label="Play {{ talk.title | escape }}">
+        <img class="yt-thumb" alt="{{ talk.title | escape }} video thumbnail" loading="lazy">
+        <button class="yt-play-btn" type="button" aria-label="Play video">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+        </button>
+      </div>
+      <div class="talk-body">
+        <div class="talk-venue">{{ talk.venue }}</div>
+        <h3>{{ talk.title }}</h3>
+        <p>{{ talk.description }}</p>
+        {% if talk.links.size > 0 %}
+          <div class="pub-actions">
+            {% for link in talk.links %}
+              <a class="pub-btn" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</div>
+
+<script>
+  (function () {
+    if (window.__ytEmbedsInitialized) return;
+    window.__ytEmbedsInitialized = true;
+    var proto = 'https://' + 'img.youtube.com/vi/';
+    var embedBase = 'https://' + 'www.youtube-nocookie.com/embed/';
+    var cards = document.querySelectorAll('.yt-embed');
+    cards.forEach(function (card) {
+      var id = card.getAttribute('data-youtube-id');
+      var title = card.getAttribute('data-title') || 'YouTube video';
+      var img = card.querySelector('.yt-thumb');
+      if (img && id) {
+        img.src = proto + id + '/hqdefault.jpg';
+      }
+      function activate() {
+        if (card.querySelector('iframe')) return;
+        var iframe = document.createElement('iframe');
+        iframe.src = embedBase + id + '?autoplay=1&rel=0';
+        iframe.title = title;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        card.innerHTML = '';
+        card.appendChild(iframe);
+      }
+      card.addEventListener('click', activate);
+      card.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activate();
+        }
+      });
+    });
+  })();
+</script>
