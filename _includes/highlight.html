@@ -10,14 +10,13 @@
     cta_url   (optional) - Button link URL
     variant   (optional) - "accent" (default, blue-tinted) or "subtle" (neutral surface)
 
-  Example:
-    {% include highlight.html
+  Example (in Liquid tags):
+    include highlight.html
        badge="Featured"
        title="Open-Weight LLM Releases"
        text="Check out Jais-2, Nanda, and Sherkala on Hugging Face."
        cta_label="View Publications"
        cta_url="/publications/"
-    %}
 -->
 <aside class="highlight-box{% if include.variant == 'subtle' %} highlight-subtle{% endif %}">
   <div class="highlight-content">

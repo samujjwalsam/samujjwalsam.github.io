@@ -1,7 +1,7 @@
 <!--
   Reusable inline SVG social icon row (zero external icon CDN dependencies).
   URLs are read from `_config.yml`. Pass `size="lg"` for larger buttons.
-  Usage: {% include social-icons.html size="lg" %}
+  Usage: include social-icons.html size="lg" (wrapped in Liquid comment/tag syntax)
 -->
 <div class="social-icons{% if include.size == 'lg' %} social-icons-lg{% endif %}" aria-label="Social links">
   {% if site.author.email %}

@@ -1,6 +1,6 @@
 <!--
   Universal tag pill list component.
-  Usage: {% include tags.html tags=item.tags %}
+  Usage: include tags.html tags=item.tags (wrapped in Liquid comment/tag syntax)
   Renders nothing if `tags` is empty or omitted.
 -->
 {% if include.tags and include.tags.size > 0 %}
